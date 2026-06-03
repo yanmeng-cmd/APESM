@@ -1,0 +1,12 @@
+=====================================
+Total cases   = 100000
+ER=0.448260 MED=0.516880
+ED histogram:
+ED=0 count=55174
+ED=1 count=38009
+ED=2 count=6772
+ED=3 count=45
+ED=4 count=0
+ED=5 count=0
+ED=6 count=0
+=====================================
