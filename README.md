@@ -84,6 +84,8 @@ The `addition/encode_err_analysys/` directory contains the supplementary experim
 
 This experiment evaluates the error behavior of the encoded compressors under uniform and Gaussian input distributions for different input widths.
 
+![Encoded compressor error analysis figure](addition/encode_err_analysys/2026-06-03_22-43.png)
+
 ### 3. 16-bit Multiplier Convergence Analysis
 
 The `addition/multiplier16_err/` directory is used to verify the sufficiency of the 16-bit multiplier error evaluation.
