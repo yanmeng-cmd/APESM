@@ -1,0 +1,164 @@
+{
+  "protocol": "table_iv_historical_v1",
+  "purpose": "Reproduce original results; historical per-case batch/runtime settings are explicit, not a unified-protocol comparison.",
+  "cases": {
+    "base-sst2": {
+      "baseline": {
+        "model": "{project}/assets/reproduction/bert/base-sst2/baseline/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-sst2/baseline/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "45788cbd088a76d05c8d716fe62929a6e002ad75f5e339f14f335915663a3c66",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.32.0",
+        "batch_size": 16,
+        "expected_metric": 0.9243119266055045
+      },
+      "hp": {
+        "model": "{project}/assets/reproduction/bert/base-sst2/hp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-sst2/hp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "9dc599187e3650a7d560fdff8edb2bdb09329f1e4d258d4238e52f1b127c8402",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "6a5df2ae03222713b56c4b39c94abb145ccabc1e08a201cd2a1736c58fbb6afc",
+        "ort_version": "1.32.0",
+        "batch_size": 32,
+        "expected_metric": 0.926605504587156
+      },
+      "lp": {
+        "model": "{project}/assets/reproduction/bert/base-sst2/lp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-sst2/lp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "354ce57dab7b7464ec72a9f7e4fbe2e77ca8156a0d6c4701d7807e27b5ff9bd1",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.32.0",
+        "batch_size": 32,
+        "expected_metric": 0.9094036697247706
+      }
+    },
+    "large-sst2": {
+      "baseline": {
+        "model": "{project}/assets/reproduction/bert/large-sst2/baseline/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-sst2/baseline/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "d880a7c6a44e565795e3b13765775f70dd96b9a64091f0550ef01a808eebe8ea",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.9334862385321101
+      },
+      "hp": {
+        "model": "{project}/assets/reproduction/bert/large-sst2/hp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-sst2/hp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "a414c0e1176f65103483ca4602c730956a3b8b7f3800780e7ae9dff9ebbd59af",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "6a5df2ae03222713b56c4b39c94abb145ccabc1e08a201cd2a1736c58fbb6afc",
+        "ort_version": "1.32.0",
+        "batch_size": 32,
+        "expected_metric": 0.9392201834862385
+      },
+      "lp": {
+        "model": "{project}/assets/reproduction/bert/large-sst2/lp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-sst2/lp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+        "model_sha256": "b1e929fa399168998c0ca16eadae3175323b551cfdf450bd2fd3d065096c7243",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.32.0",
+        "batch_size": 32,
+        "expected_metric": 0.9151376146788991
+      }
+    },
+    "base-stsb": {
+      "baseline": {
+        "model": "{project}/assets/reproduction/bert/base-stsb/baseline/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-stsb/baseline/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8654464610385669
+      },
+      "hp": {
+        "model": "{project}/assets/reproduction/bert/base-stsb/hp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-stsb/hp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "6a5df2ae03222713b56c4b39c94abb145ccabc1e08a201cd2a1736c58fbb6afc",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8656199330750178
+      },
+      "lp": {
+        "model": "{project}/assets/reproduction/bert/base-stsb/lp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/base-stsb/lp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b",
+        "tokenizer_sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8556073965136377,
+        "adapter": "{project}/assets/reproduction/bert/base-stsb/lp/adapter.npz",
+        "adapter_sha256": "c216638c36b39d262d953e8b5c14f80fd63c1b3e99aa9f66d75324939b47ec8d"
+      }
+    },
+    "large-stsb": {
+      "baseline": {
+        "model": "{project}/assets/reproduction/bert/large-stsb/baseline/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-stsb/baseline/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8950553978690673
+      },
+      "hp": {
+        "model": "{project}/assets/reproduction/bert/large-stsb/hp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-stsb/hp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "6a5df2ae03222713b56c4b39c94abb145ccabc1e08a201cd2a1736c58fbb6afc",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8983930503143664,
+        "adapter": "{project}/assets/reproduction/bert/large-stsb/hp/adapter.npz",
+        "adapter_sha256": "457d5f8526d923d520fc13f3f42aa8f3af6b5faaa0efd5f7f274873765c3494e"
+      },
+      "lp": {
+        "model": "{project}/assets/reproduction/bert/large-stsb/lp/model.onnx",
+        "tokenizer": "{project}/assets/reproduction/bert/large-stsb/lp/tokenizer.json",
+        "validation": "{project}/assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+        "model_sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c",
+        "tokenizer_sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08",
+        "validation_sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9",
+        "table_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+        "ort_version": "1.23.2",
+        "batch_size": 8,
+        "expected_metric": 0.8833385586066841,
+        "adapter": "{project}/assets/reproduction/bert/large-stsb/lp/adapter.npz",
+        "adapter_sha256": "d0a6d4aea92924c4391371b84aa1572dced7a57c388824b53ff1834335eaff11"
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "apesm_array_lp": {
+    "group": "array",
+    "top": "apesm_array_lp",
+    "generics": "",
+    "sources": [
+      "rtl/approx8/hp/pp_center_hp.v",
+      "rtl/approx8/hp/pp_high_hp.v",
+      "rtl/approx8/hp/pp_low_hp.v",
+      "rtl/approx8/hp/top_multiplier8_hp.v",
+      "rtl/approx8/lp/pp_center_lp.v",
+      "rtl/approx8/lp/pp_high_lp.v",
+      "rtl/approx8/lp/pp_low_lp.v",
+      "rtl/approx8/lp/top_multiplier8_lp.v",
+      "rtl/mx/array/apesm_mac_pe.v",
+      "rtl/mx/array/top_apesm_systolic.v"
+    ],
+    "period_ns": 2.28125,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "apesm_array_hp": {
+    "group": "array",
+    "top": "apesm_array_hp",
+    "generics": "",
+    "sources": [
+      "rtl/approx8/hp/pp_center_hp.v",
+      "rtl/approx8/hp/pp_high_hp.v",
+      "rtl/approx8/hp/pp_low_hp.v",
+      "rtl/approx8/hp/top_multiplier8_hp.v",
+      "rtl/approx8/lp/pp_center_lp.v",
+      "rtl/approx8/lp/pp_high_lp.v",
+      "rtl/approx8/lp/pp_low_lp.v",
+      "rtl/approx8/lp/top_multiplier8_lp.v",
+      "rtl/mx/array/apesm_mac_pe.v",
+      "rtl/mx/array/top_apesm_systolic.v"
+    ],
+    "period_ns": 2.28125,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_exact_e4m3_n8": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=4 man_width=3",
+    "sources": [
+      "third_party/mx/src/exact_accum/clz.sv",
+      "third_party/mx/src/exact_accum/convert_fixed2bf16.sv",
+      "third_party/mx/src/exact_accum/pe_exact_2s.sv",
+      "third_party/mx/src/exact_accum/top_exact_systolic_mx.sv"
+    ],
+    "period_ns": 1.6875,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_exact_e5m2_n8_2s": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=5 man_width=2",
+    "sources": [
+      "third_party/mx/src/exact_accum/clz.sv",
+      "third_party/mx/src/exact_accum/convert_fixed2bf16.sv",
+      "third_party/mx/src/exact_accum/pe_exact_2s.sv",
+      "third_party/mx/src/exact_accum/top_exact_systolic_mx.sv"
+    ],
+    "period_ns": 1.984375,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_bf16_e4m3_n8": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=4 man_width=3",
+    "sources": [
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv",
+      "third_party/mx/src/bf16_accum/bf16_adder.sv",
+      "third_party/mx/src/bf16_accum/pe_bf16_2s.sv",
+      "third_party/mx/src/bf16_accum/top_bf16_systolic_mx_2s.sv"
+    ],
+    "period_ns": 4.359375,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_exact_e3m2_n8": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=3 man_width=2",
+    "sources": [
+      "third_party/mx/src/exact_accum/clz.sv",
+      "third_party/mx/src/exact_accum/convert_fixed2bf16.sv",
+      "third_party/mx/src/exact_accum/pe_exact_2s.sv",
+      "third_party/mx/src/exact_accum/top_exact_systolic_mx.sv"
+    ],
+    "period_ns": 1.390625,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_bf16_e5m2_n8_2s": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=5 man_width=2",
+    "sources": [
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv",
+      "third_party/mx/src/bf16_accum/bf16_adder.sv",
+      "third_party/mx/src/bf16_accum/pe_bf16_2s.sv",
+      "third_party/mx/src/bf16_accum/top_bf16_systolic_mx_2s.sv"
+    ],
+    "period_ns": 4.0625,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_bf16_e3m2_n8": {
+    "group": "array",
+    "top": "systolic_array_MX",
+    "generics": "N=8 k=32 exp_width=3 man_width=2",
+    "sources": [
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv",
+      "third_party/mx/src/bf16_accum/bf16_adder.sv",
+      "third_party/mx/src/bf16_accum/pe_bf16_2s.sv",
+      "third_party/mx/src/bf16_accum/top_bf16_systolic_mx_2s.sv"
+    ],
+    "period_ns": 3.765625,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "apesm_pipe8_hp": {
+    "group": "multiplier",
+    "top": "apesm_pipe8_hp",
+    "generics": "",
+    "sources": [
+      "rtl/approx8/hp/pp_center_hp.v",
+      "rtl/approx8/hp/pp_high_hp.v",
+      "rtl/approx8/hp/pp_low_hp.v",
+      "rtl/approx8/hp/top_multiplier8_hp.v",
+      "rtl/approx8/lp/pp_center_lp.v",
+      "rtl/approx8/lp/pp_high_lp.v",
+      "rtl/approx8/lp/pp_low_lp.v",
+      "rtl/approx8/lp/top_multiplier8_lp.v",
+      "rtl/mx/multiplier/apesm_pipe8.v"
+    ],
+    "period_ns": 10.0,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_mul_e4m3": {
+    "group": "multiplier",
+    "top": "mx_mul_pipe",
+    "generics": "EXP_WIDTH=4 MAN_WIDTH=3",
+    "sources": [
+      "rtl/mx/multiplier/mx_mul_pipe.v",
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv"
+    ],
+    "period_ns": 10.0,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "apesm_pipe8_lp": {
+    "group": "multiplier",
+    "top": "apesm_pipe8_lp",
+    "generics": "",
+    "sources": [
+      "rtl/approx8/hp/pp_center_hp.v",
+      "rtl/approx8/hp/pp_high_hp.v",
+      "rtl/approx8/hp/pp_low_hp.v",
+      "rtl/approx8/hp/top_multiplier8_hp.v",
+      "rtl/approx8/lp/pp_center_lp.v",
+      "rtl/approx8/lp/pp_high_lp.v",
+      "rtl/approx8/lp/pp_low_lp.v",
+      "rtl/approx8/lp/top_multiplier8_lp.v",
+      "rtl/mx/multiplier/apesm_pipe8.v"
+    ],
+    "period_ns": 10.0,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_mul_e5m2": {
+    "group": "multiplier",
+    "top": "mx_mul_pipe",
+    "generics": "EXP_WIDTH=5 MAN_WIDTH=2",
+    "sources": [
+      "rtl/mx/multiplier/mx_mul_pipe.v",
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv"
+    ],
+    "period_ns": 10.0,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  },
+  "mx_mul_e3m2": {
+    "group": "multiplier",
+    "top": "mx_mul_pipe",
+    "generics": "EXP_WIDTH=3 MAN_WIDTH=2",
+    "sources": [
+      "rtl/mx/multiplier/mx_mul_pipe.v",
+      "third_party/mx/src/bf16_accum/mx_multiplier.sv"
+    ],
+    "period_ns": 10.0,
+    "part": "xcu280-fsvh2892-2L-e",
+    "synthesis_period_ns": 10.0
+  }
+}

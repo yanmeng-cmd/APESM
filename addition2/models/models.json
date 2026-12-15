@@ -1,0 +1,56 @@
+{
+  "phase": "source_release",
+  "comparisons": [
+    "Baseline",
+    "APESM-HP",
+    "APESM-LP"
+  ],
+  "models": [
+    {
+      "name": "LeNet",
+      "role": "main",
+      "task": "handwritten_digit_recognition",
+      "metric": "top1_accuracy",
+      "model": "assets/models/lenet/Weights/MNIST",
+      "source": "assets/models/lenet/source.json",
+      "dataset": "assets/datasets/mnist",
+      "dataset_source": "assets/datasets/mnist/source.json",
+      "split": "test",
+      "samples": 10000,
+      "operand_audit": "Three ApproxFlow convolutions subtract activation and weight zero points before looking up the unsigned magnitudes. The product sign is applied before accumulation."
+    },
+    {
+      "name": "ResNet-50",
+      "role": "main",
+      "task": "image_classification",
+      "metric": "top1_accuracy",
+      "model": "assets/models/resnet50/resnet50-v1-12-int8.onnx",
+      "labels": "assets/models/resnet50/synset.txt",
+      "source": "https://huggingface.co/onnxmodelzoo/resnet50-v1-12-int8/blob/d843735a7f2c4a254931a633f6dc5758d52f06ee/resnet50-v1-12-int8.onnx",
+      "sha256": "c234f30975989788b4405f25253275aae247ab6dbdd34aaa69ab0a59ff76f6d0",
+      "dataset": "assets/datasets/imagenet-1k",
+      "dataset_source": "https://image-net.org/data/ILSVRC/blurred/val_blurred.tar.gz",
+      "split": "face_blurred_validation",
+      "samples": 49997,
+      "operand_audit": "53 QLinearConv nodes have UINT8 activations and INT8 weights. The adapter directly centers the signed weights and the activations before magnitude multiplication."
+    },
+    {
+      "name": "MobileNetV1",
+      "role": "main",
+      "task": "object_detection",
+      "metric": "coco_ap_iou_0.50_to_0.95",
+      "model": "assets/models/mobilenetv1/detect.tflite",
+      "labels": "assets/models/mobilenetv1/labelmap.txt",
+      "source": "https://storage.googleapis.com/download.tensorflow.org/models/tflite/coco_ssd_mobilenet_v1_0.75_quant_2018_06_29.zip",
+      "archive_sha256": "a809cd290b4d6a2e8a9d5dad076e0bd695b8091974e0eed1052b480b2f21b6dc",
+      "sha256": "e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13",
+      "dataset": "assets/datasets/coco2017/val2017",
+      "annotations": "assets/datasets/coco2017/annotations/instances_val2017.json",
+      "dataset_source": "assets/datasets/coco2017/source.json",
+      "split": "validation",
+      "samples": 5000,
+      "operand_audit": "34 CONV_2D and 13 DEPTHWISE_CONV_2D nodes have UINT8 activation and weight tensors with INT32 bias. The graph uses nonzero weight zero points. All image IDs and JPEG dimensions match the 2017 annotations."
+    }
+  ],
+  "bert_protocol": "evaluation/bert.json"
+}

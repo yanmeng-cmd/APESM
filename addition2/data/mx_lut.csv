@@ -1,0 +1,9 @@
+case,total_LUT,multiplication,accumulation,output_and_other,Design
+mx_exact_e5m2_n8_2s,49591,10780,4672,34139,MX Exact E5M2
+mx_bf16_e5m2_n8_2s,13934,2304,10490,1140,MX BF16 E5M2
+apesm_array_lp,6223,3812,2271,140,APESM-LP
+mx_bf16_e3m2_n8,13879,1728,10971,1180,MX BF16 E3M2
+mx_exact_e4m3_n8,30570,8806,2752,19012,MX Exact E4M3
+mx_exact_e3m2_n8,16266,4244,1600,10422,MX Exact E3M2
+mx_bf16_e4m3_n8,14510,3007,10342,1161,MX BF16 E4M3
+apesm_array_hp,6350,3940,2271,139,APESM-HP

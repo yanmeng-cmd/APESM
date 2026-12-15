@@ -1,0 +1,12 @@
+{
+  "resnet": {
+    "baseline": "c234f30975989788b4405f25253275aae247ab6dbdd34aaa69ab0a59ff76f6d0",
+    "hp": "11500b8e03f5df3a837e43d214436fac91e57b230dabd56fab4dd9d6e68caff6",
+    "lp": "48f25afcadfce61781e677e167275685e5fa2b56352db04b2ad9d0dab100697b"
+  },
+  "mobile": {
+    "baseline": "e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13",
+    "hp": "fc8dbf9d69f75ac4d59f00ca69c80d912d255e34f6888b5daa3f5614975fabbb",
+    "lp": "1dc7aacb90b8a51ef52bd5391f1ecb87750724cb879152d0e1c60fde04ce037a"
+  }
+}
