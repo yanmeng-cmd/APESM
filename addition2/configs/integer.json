@@ -1,0 +1,238 @@
+{
+  "APESM-A": {
+    "bits": 8,
+    "top": "remove_a",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-A/remove_a.v"
+    ],
+    "threads": 4
+  },
+  "APESM-B": {
+    "bits": 8,
+    "top": "remove_b",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-B/remove_b.v"
+    ],
+    "threads": 4
+  },
+  "APESM-BC": {
+    "bits": 8,
+    "top": "remove_bc",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-BC/remove_bc.v"
+    ],
+    "threads": 4
+  },
+  "APESM-C": {
+    "bits": 8,
+    "top": "remove_c",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-C/remove_c.v"
+    ],
+    "threads": 4
+  },
+  "APESM-HHHH": {
+    "bits": 16,
+    "top": "multiplier16_hhhh",
+    "ports": [
+      "A_multiplicand",
+      "B_multiplier",
+      "final_product"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-HHHH/multiplier16_hhhh.v",
+      "rtl/integer/APESM-HHHH/top_multiplier8_hp.v",
+      "rtl/integer/APESM-HHHH/pp_low_hp.v",
+      "rtl/integer/APESM-HHHH/pp_center_hp.v",
+      "rtl/integer/APESM-HHHH/pp_high_hp.v",
+      "rtl/integer/APESM-HHHH/top_multiplier8_lp.v",
+      "rtl/integer/APESM-HHHH/pp_low_lp.v",
+      "rtl/integer/APESM-HHHH/pp_center_lp.v",
+      "rtl/integer/APESM-HHHH/pp_high_lp.v"
+    ],
+    "threads": 4
+  },
+  "APESM-HP": {
+    "bits": 8,
+    "top": "top_multiplier8_hp",
+    "ports": [
+      "A_multiplicand",
+      "B_multiplier",
+      "final_product"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-HP/top_multiplier8_hp.v",
+      "rtl/integer/APESM-HP/pp_low_hp.v",
+      "rtl/integer/APESM-HP/pp_center_hp.v",
+      "rtl/integer/APESM-HP/pp_high_hp.v"
+    ],
+    "threads": 4
+  },
+  "APESM-LLLL": {
+    "bits": 16,
+    "top": "multiplier16_llll",
+    "ports": [
+      "A_multiplicand",
+      "B_multiplier",
+      "final_product"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-LLLL/multiplier16_llll.v",
+      "rtl/integer/APESM-LLLL/top_multiplier8_hp.v",
+      "rtl/integer/APESM-LLLL/pp_low_hp.v",
+      "rtl/integer/APESM-LLLL/pp_center_hp.v",
+      "rtl/integer/APESM-LLLL/pp_high_hp.v",
+      "rtl/integer/APESM-LLLL/top_multiplier8_lp.v",
+      "rtl/integer/APESM-LLLL/pp_low_lp.v",
+      "rtl/integer/APESM-LLLL/pp_center_lp.v",
+      "rtl/integer/APESM-LLLL/pp_high_lp.v"
+    ],
+    "threads": 4
+  },
+  "APESM-LP": {
+    "bits": 8,
+    "top": "top_multiplier8_lp",
+    "ports": [
+      "A_multiplicand",
+      "B_multiplier",
+      "final_product"
+    ],
+    "generics": {},
+    "signed": false,
+    "sources": [
+      "rtl/integer/APESM-LP/top_multiplier8_lp.v",
+      "rtl/integer/APESM-LP/pp_low_lp.v",
+      "rtl/integer/APESM-LP/pp_center_lp.v",
+      "rtl/integer/APESM-LP/pp_high_lp.v"
+    ],
+    "threads": 4
+  },
+  "FABM-18": {
+    "bits": 16,
+    "top": "dut_comb",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": true,
+    "sources": [
+      "third_party/fabm/FABM/32 x 32/sources/Acc_Radix8.v",
+      "third_party/fabm/FABM/16 x 16/sources/Approxi_Mult.v",
+      "third_party/fabm/FABM/16 x 16/sources/Carry_Chains_1.v",
+      "third_party/fabm/FABM/16 x 16/sources/Carry_Chains_2.v",
+      "third_party/fabm/FABM/16 x 16/sources/Triple_A_Generation.v",
+      "rtl/integer/FABM-18/dut_comb.v"
+    ],
+    "threads": 4,
+    "precision_note": "Native signed design; excluded from unsigned precision tests."
+  },
+  "FABM-20": {
+    "bits": 16,
+    "top": "dut_comb",
+    "ports": [
+      "a",
+      "b",
+      "p"
+    ],
+    "generics": {},
+    "signed": true,
+    "sources": [
+      "third_party/fabm/FABM/32 x 32/sources/Acc_Radix8.v",
+      "third_party/fabm/FABM/16 x 16/sources/Approxi_Mult.v",
+      "third_party/fabm/FABM/16 x 16/sources/Carry_Chains_1.v",
+      "third_party/fabm/FABM/16 x 16/sources/Carry_Chains_2.v",
+      "third_party/fabm/FABM/16 x 16/sources/Triple_A_Generation.v",
+      "rtl/integer/FABM-20/dut_comb.v"
+    ],
+    "threads": 4,
+    "precision_note": "Native signed design; excluded from unsigned precision tests."
+  },
+  "LHAM1": {
+    "bits": 8,
+    "top": "lham_approx_primitives",
+    "ports": [
+      "x",
+      "y",
+      "p"
+    ],
+    "generics": {
+      "C0": 0,
+      "C1": 1,
+      "C2": 2,
+      "C3": 3,
+      "C4": 2,
+      "C5": 4,
+      "C6": 3,
+      "POLICY": 1
+    },
+    "signed": false,
+    "sources": [
+      "third_party/lham/rtl/carry8_compat.v",
+      "third_party/lham/rtl/core_carry4.v"
+    ],
+    "threads": 4,
+    "implementation_note": "Independent reconstruction; not official author RTL."
+  },
+  "LHAM2": {
+    "bits": 8,
+    "top": "lham_approx_primitives",
+    "ports": [
+      "x",
+      "y",
+      "p"
+    ],
+    "generics": {
+      "C0": 0,
+      "C1": 1,
+      "C2": 1,
+      "C3": 3,
+      "C4": 1,
+      "C5": 3,
+      "C6": 3,
+      "POLICY": 1
+    },
+    "signed": false,
+    "sources": [
+      "third_party/lham/rtl/carry8_compat.v",
+      "third_party/lham/rtl/core_carry4.v"
+    ],
+    "threads": 4,
+    "implementation_note": "Independent reconstruction; not official author RTL."
+  }
+}

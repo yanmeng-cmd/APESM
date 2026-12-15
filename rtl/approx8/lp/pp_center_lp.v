@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// Center partial-product generator for the LP 8x8 multiplier.
 module pp_center_lp (
     input wire [7:0] A_multiplicand_center,
     input wire [7:0] B_multiplier_center,
@@ -10,7 +9,6 @@ module pp_center_lp (
     output wire carry_center_to_high
 );
 
-  // LUT outputs and compensation signals for the center region.
   wire [13:0] center_terms;
   wire [3:0] center_err;
 

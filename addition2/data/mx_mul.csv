@@ -1,0 +1,6 @@
+Design,Bits,LUTs,FFs,Delay_ns,Case
+APESM-HP,8,44,32,1.726,apesm_pipe8_hp
+MX BF16 E4M3,8,53,32,1.955,mx_mul_e4m3
+APESM-LP,8,42,32,1.558,apesm_pipe8_lp
+MX BF16 E5M2,8,40,30,1.868,mx_mul_e5m2
+MX BF16 E3M2,6,26,25,1.394,mx_mul_e3m2

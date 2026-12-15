@@ -1,8 +1,5 @@
 `timescale 1ns / 1ps
 
-// This testbench keeps the original random-input evaluation logic,
-// and records the error metrics at several checkpoint sample sizes:
-// 100k, 1M, 2M, 5M, 10M
 
 module tb_multiplier16_convergence;
 

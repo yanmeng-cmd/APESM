@@ -24,6 +24,7 @@ This directory contains the RTL source files, testbenches, image evaluation flow
 - `tb/`: top-level SystemVerilog testbenches
 - `img_compare/`: image-based application evaluation flow
 - `addition/`: supplementary experiments requested during review
+- [`addition2/`](addition2/): additional multiplier comparisons, ablation, quantized model evaluation and MX experiments
 
 ## RTL Organization
 

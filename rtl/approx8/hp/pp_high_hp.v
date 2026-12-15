@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// High-weight partial-product generator for the HP 8x8 multiplier.
 module pp_high_hp (
     input wire [7:1] A_multiplicand_high,
     input wire [7:1] B_multiplier_high,
@@ -9,7 +8,6 @@ module pp_high_hp (
     output wire [6:0] final_second_stage3
 );
 
-  // LUT outputs and carry terms for the high-weight region.
   wire [15:0] high_terms;
   wire [9:0] high_carry_terms;
 
@@ -182,7 +180,6 @@ module pp_high_hp (
       .O6(high_terms[15])
   );
 
-  // First carry chain for weight 8 to 11.
   wire [3:0] high_propagation_even;
   wire [3:0] high_generate_even;
   wire       high_cin_even = 1'b0;
@@ -205,7 +202,6 @@ module pp_high_hp (
       .S     (high_propagation_even)
   );
 
-  // Second carry chain for weight 8 to 11.
   wire [3:0] high_propagation_odd;
   wire [3:0] high_generate_odd;
   wire       high_cin_odd = 1'b0;
@@ -235,7 +231,6 @@ module pp_high_hp (
   assign compressor_sum[0] = carry_center_to_high;
 
 
-//approx 4：2 compressor
   LUT6_2 #(
       .INIT(64'hFFFCFCC03CC3C33C)
   ) high_16 (
@@ -270,11 +265,9 @@ module pp_high_hp (
                              | (high_terms[11] & high_carry_odd[3])
                              | (high_carry_even[3] & high_carry_odd[3]);
 
-  // half adder
   assign compressor_sum[6] = high_terms[15] ^ compressor_carry[3];
   assign compressor_carry[5] = high_terms[15] & compressor_carry[3];
 
-  // half adder
   assign compressor_sum[7] = compressor_carry[4] ^ high_terms[12];
   assign compressor_carry[6] = compressor_carry[4] & high_terms[12];
   

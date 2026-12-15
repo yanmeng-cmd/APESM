@@ -1,0 +1,52 @@
+{
+  "scope": "47/47 original LP; per-output-channel UINT8 weights",
+  "initial_sha256": "e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13",
+  "lp_sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2",
+  "best_step": 2000,
+  "activation_quantization": "original per-tensor scales frozen",
+  "weight_quantization": "per-output-channel symmetric magnitude with UINT8 zero point 128",
+  "ap_drop_points": 1.7396009597137136,
+  "target_met": true,
+  "checkpoint_sha256": "1dc7aacb90b8a51ef52bd5391f1ecb87750724cb879152d0e1c60fde04ce037a",
+  "validation": {
+    "images": 5000,
+    "results": {
+      "baseline": {
+        "coco_ap": 0.15894559292928986,
+        "top1": 0.6821521948534471,
+        "coco_ap50": 0.2736591293790082,
+        "coco_ap75": 0.1630641800170305
+      },
+      "previous_lp": {
+        "coco_ap": 0.13499227459994154,
+        "top1": 0.6545204348424384,
+        "coco_ap50": 0.24118039588300177,
+        "coco_ap75": 0.13778751075218243
+      },
+      "perchannel_lp": {
+        "coco_ap": 0.14154958333215273,
+        "top1": 0.661813678271639,
+        "coco_ap50": 0.2494298424848944,
+        "coco_ap75": 0.14320399319644742
+      }
+    }
+  },
+  "confirmation": {
+    "images": 512,
+    "results": {
+      "best": {
+        "coco_ap": 0.17057657152608094,
+        "top1": 0.683072546230441,
+        "coco_ap50": 0.284803907609911,
+        "coco_ap75": 0.18204887592564242
+      }
+    }
+  },
+  "reload_validation": {
+    "images": 5000,
+    "coco_ap": 0.14154958333215273,
+    "checked_cpu_layers": 47,
+    "checked_cpu_channels": 94,
+    "matches_training_checkpoint": true
+  }
+}

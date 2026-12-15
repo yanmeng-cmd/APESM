@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// Top-level 8x8 LP approximate multiplier.
 module top_multiplier8_lp (
    input  wire [7:0] A_multiplicand,
    input  wire [7:0] B_multiplier,

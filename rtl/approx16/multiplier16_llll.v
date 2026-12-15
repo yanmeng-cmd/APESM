@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// 16x16 tiled multiplier using four LP 8x8 blocks.
 module multiplier16_llll (
     input  wire [15:0] A_multiplicand,
     input  wire [15:0] B_multiplier,

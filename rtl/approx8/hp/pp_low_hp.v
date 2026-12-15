@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// Low-weight partial-product generator for the HP 8x8 multiplier.
 module pp_low_hp (
     input wire [3:0] A_multiplicand_low,
     input wire [3:0] B_multiplier_low,

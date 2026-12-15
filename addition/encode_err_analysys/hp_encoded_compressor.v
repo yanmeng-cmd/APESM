@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// High-precision encoded compressor aligned with the original lp1_compressor logic.
 module hp_encoded_compressor (
     input  wire a,
     input  wire b,

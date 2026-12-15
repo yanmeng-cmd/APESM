@@ -58,7 +58,7 @@ def ssim_paper(exact_img, approx_img, C1=None, C2=None):
     sigma_y = np.std(approx_img)
     sigma_xy = np.mean((exact_img - mu_x) * (approx_img - mu_y))
     
-    ssim_val = ((2 * mu_x * mu_y + C1) * (2 * sigma_xy + C2)) / \
+    ssim_val = ((2 * mu_x * mu_y + C1) * (2 * sigma_xy + C2)) /\
                ((mu_x**2 + mu_y**2 + C1) * (sigma_x**2 + sigma_y**2 + C2))
     return ssim_val
 

@@ -1,0 +1,499 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std/model.onnx",
+      "target": "assets/reproduction/bert/base-sst2/baseline/model.onnx",
+      "sha256": "45788cbd088a76d05c8d716fe62929a6e002ad75f5e339f14f335915663a3c66"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std/tokenizer.json",
+      "target": "assets/reproduction/bert/base-sst2/baseline/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std_hp_qat/model.onnx",
+      "target": "assets/reproduction/bert/base-sst2/hp/model.onnx",
+      "sha256": "9dc599187e3650a7d560fdff8edb2bdb09329f1e4d258d4238e52f1b127c8402"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std/tokenizer.json",
+      "target": "assets/reproduction/bert/base-sst2/hp/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std_qat_v9/model.onnx",
+      "target": "assets/reproduction/bert/base-sst2/lp/model.onnx",
+      "sha256": "354ce57dab7b7464ec72a9f7e4fbe2e77ca8156a0d6c4701d7807e27b5ff9bd1"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_std/tokenizer.json",
+      "target": "assets/reproduction/bert/base-sst2/lp/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_orig/model.onnx",
+      "target": "assets/reproduction/bert/large-sst2/baseline/model.onnx",
+      "sha256": "d880a7c6a44e565795e3b13765775f70dd96b9a64091f0550ef01a808eebe8ea"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_orig/tokenizer.json",
+      "target": "assets/reproduction/bert/large-sst2/baseline/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_hp_qat/model.onnx",
+      "target": "assets/reproduction/bert/large-sst2/hp/model.onnx",
+      "sha256": "a414c0e1176f65103483ca4602c730956a3b8b7f3800780e7ae9dff9ebbd59af"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_orig/tokenizer.json",
+      "target": "assets/reproduction/bert/large-sst2/hp/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_qat_v3/model.onnx",
+      "target": "assets/reproduction/bert/large-sst2/lp/model.onnx",
+      "sha256": "b1e929fa399168998c0ca16eadae3175323b551cfdf450bd2fd3d065096c7243"
+    },
+    {
+      "root": "bert",
+      "source": "assets/models/bert/sst2_large_orig/tokenizer.json",
+      "target": "assets/reproduction/bert/large-sst2/lp/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/onnx/model_quint8_avx2.onnx",
+      "target": "assets/reproduction/bert/base-stsb/baseline/model.onnx",
+      "sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/tokenizer.json",
+      "target": "assets/reproduction/bert/base-stsb/baseline/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/onnx/model_quint8_avx2.onnx",
+      "target": "assets/reproduction/bert/base-stsb/hp/model.onnx",
+      "sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/tokenizer.json",
+      "target": "assets/reproduction/bert/base-stsb/hp/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/onnx/model_quint8_avx2.onnx",
+      "target": "assets/reproduction/bert/base-stsb/lp/model.onnx",
+      "sha256": "1743dae3f55b99b8bf793fb84b0086709588aa48808422fa12585f9c71d0011b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-lp-01/assets/models/bert/stsb_sbert/tokenizer.json",
+      "target": "assets/reproduction/bert/base-stsb/lp/tokenizer.json",
+      "sha256": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-stsb-fp32-blocks-01/experiment/all_lp-adapter.npz",
+      "target": "assets/reproduction/bert/base-stsb/lp/adapter.npz",
+      "sha256": "c216638c36b39d262d953e8b5c14f80fd63c1b3e99aa9f66d75324939b47ec8d"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/model.onnx",
+      "target": "assets/reproduction/bert/large-stsb/baseline/model.onnx",
+      "sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/tokenizer.json",
+      "target": "assets/reproduction/bert/large-stsb/baseline/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/model.onnx",
+      "target": "assets/reproduction/bert/large-stsb/hp/model.onnx",
+      "sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/tokenizer.json",
+      "target": "assets/reproduction/bert/large-stsb/hp/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/hp-eval/bert-large-stsb-sft/experiment/all_lp-adapter.npz",
+      "target": "assets/reproduction/bert/large-stsb/hp/adapter.npz",
+      "sha256": "457d5f8526d923d520fc13f3f42aa8f3af6b5faaa0efd5f7f274873765c3494e"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/model.onnx",
+      "target": "assets/reproduction/bert/large-stsb/lp/model.onnx",
+      "sha256": "29803bbc1ebd8bf79123a06b81e9bec98e3e4c21328543db125d3d91916bb32c"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-full-lp-01/stsb/tokenizer.json",
+      "target": "assets/reproduction/bert/large-stsb/lp/tokenizer.json",
+      "sha256": "9720ec9f57683b9b2abe85ef7958a4d90c1769df357d0f44516a4919f476db08"
+    },
+    {
+      "root": "mobile",
+      "source": "runs/bert-large-prog-lut-02/stsb/all_lp-adapter.npz",
+      "target": "assets/reproduction/bert/large-stsb/lp/adapter.npz",
+      "sha256": "d0a6d4aea92924c4391371b84aa1572dced7a57c388824b53ff1834335eaff11"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/glue/sst2/train-00000-of-00001.parquet",
+      "target": "assets/datasets/glue/sst2/train-00000-of-00001.parquet",
+      "sha256": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+      "target": "assets/datasets/glue/sst2/validation-00000-of-00001.parquet",
+      "sha256": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/glue/stsb/train-00000-of-00001.parquet",
+      "target": "assets/datasets/glue/stsb/train-00000-of-00001.parquet",
+      "sha256": "bbd93bbb988fd18437e02185fe3b2bd9a18350376c392e7820de9df1b247ed1f"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+      "target": "assets/datasets/glue/stsb/validation-00000-of-00001.parquet",
+      "sha256": "152de7cf1fa34ee4df1c243bd209b02ade21a1d5c4fb3b7da5240f78e4000aa9"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/resnet50/resnet50-v1-12-int8.onnx",
+      "target": "assets/models/resnet50/resnet50-v1-12-int8.onnx",
+      "sha256": "c234f30975989788b4405f25253275aae247ab6dbdd34aaa69ab0a59ff76f6d0"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/resnet50/synset.txt",
+      "target": "assets/models/resnet50/synset.txt",
+      "sha256": "acf75ef0abe89694b19056e0796401068b459c457baa30335f240c7692857355"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/mobilenetv1/detect.tflite",
+      "target": "assets/models/mobilenetv1/detect.tflite",
+      "sha256": "e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/mobilenetv1/labelmap.txt",
+      "target": "assets/models/mobilenetv1/labelmap.txt",
+      "sha256": "c7e79c855f73cbba9f33d649d60e1676eb0a974021a41696d1ac0d4b7f7e0211"
+    },
+    {
+      "root": "project",
+      "source": "records/models/resnet50-all-hp-step900.onnx",
+      "target": "weights/resnet50-all-hp-step900.onnx",
+      "sha256": "11500b8e03f5df3a837e43d214436fac91e57b230dabd56fab4dd9d6e68caff6",
+      "archive_path": "records/models/resnet50-all-hp-step900.onnx"
+    },
+    {
+      "root": "project",
+      "source": "records/models/resnet50-all-lp-step900.onnx",
+      "target": "weights/resnet50-all-lp-step900.onnx",
+      "sha256": "48f25afcadfce61781e677e167275685e5fa2b56352db04b2ad9d0dab100697b",
+      "archive_path": "records/models/resnet50-all-lp-step900.onnx"
+    },
+    {
+      "root": "project",
+      "source": "records/models/mobilenetv1-hp-sft-all47.tflite",
+      "target": "weights/mobilenetv1-hp-sft-all47.tflite",
+      "sha256": "fc8dbf9d69f75ac4d59f00ca69c80d912d255e34f6888b5daa3f5614975fabbb",
+      "archive_path": "records/models/mobilenetv1-hp-sft-all47.tflite"
+    },
+    {
+      "root": "project",
+      "source": "records/models/mobilenetv1-lp-perchannel.pt",
+      "target": "weights/mobilenetv1-lp-perchannel.pt",
+      "sha256": "1dc7aacb90b8a51ef52bd5391f1ecb87750724cb879152d0e1c60fde04ce037a",
+      "archive_path": "records/models/mobilenetv1-lp-perchannel.pt"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Tests/Utils.h",
+      "target": "assets/models/lenet/Tests/Utils.h",
+      "sha256": "4a1e0e20c934964df66201730ff90013eb448defe83535b0053a0d53eba330aa"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Tests/TestQuantArray0.h",
+      "target": "assets/models/lenet/Tests/TestQuantArray0.h",
+      "sha256": "c197358003d147559544132e1c741fb0dd05375596437a097f152cb53344589f"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/NDArrayQuantCPU.h",
+      "target": "assets/models/lenet/Headers/NDArrayQuantCPU.h",
+      "sha256": "9bc2f9887be46c478776d242b6f78ac9d1c937e6403a95a49ab8944826b8a9b4"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Operator.h",
+      "target": "assets/models/lenet/Headers/Operator.h",
+      "sha256": "cf7c06f7fe4b9db1f7cb08d1010a254bff793f94c736febb179387de3003f078"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Ref.h",
+      "target": "assets/models/lenet/Headers/Ref.h",
+      "sha256": "9ce9af52afb9da4f06432d588446e6242137daa48aff3ac766623d506336bf91"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Thread.h",
+      "target": "assets/models/lenet/Headers/Thread.h",
+      "sha256": "636e2db9975c08b526662d38c8d9fb6b5c87e8df0fa78108e1c863b2841454b5"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsQuant.h",
+      "target": "assets/models/lenet/Headers/OpsQuant.h",
+      "sha256": "143ff6e739c3cfa616e70f4c6edb73425ccb43816128a4bc75300ca91f4b413c"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Timer.h",
+      "target": "assets/models/lenet/Headers/Timer.h",
+      "sha256": "9c9c44ac801b9a1a07b025b3b708e90f20019a4656ada618d57b2d79086f46fc"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Variable.h",
+      "target": "assets/models/lenet/Headers/Variable.h",
+      "sha256": "f709e314a225c92c0ec6f8232e2131e17f882dc6f4e589d722f2fc90d3bde250"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Range.h",
+      "target": "assets/models/lenet/Headers/Range.h",
+      "sha256": "0120f5e8bbb6baef0a226bf0ce224e2380643b712520cb666dc4c6ab115d0e43"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/FixedNum.h",
+      "target": "assets/models/lenet/Headers/FixedNum.h",
+      "sha256": "788a5bb68116a0cb7286f7b54220065362f958b60db152867daa93ac166ce6af"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/NDArrayFloatCPU.h",
+      "target": "assets/models/lenet/Headers/NDArrayFloatCPU.h",
+      "sha256": "6b6966dcec7afbbb93a848df0fcf391b8600d3853ab99d01c3104ced0c37423e"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsFloat.h",
+      "target": "assets/models/lenet/Headers/OpsFloat.h",
+      "sha256": "166fd93d13c7ec89caf04021985422b7b9e13e791418a1e701d00b9d5756d55d"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/Common.h",
+      "target": "assets/models/lenet/Headers/Common.h",
+      "sha256": "b9ba78456a5aa5d65f2a8ee1aa3188a3c3045e643d9d9f6f8e5590d34ec4ff57"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/NDArrayApproxCPU.h",
+      "target": "assets/models/lenet/Headers/NDArrayApproxCPU.h",
+      "sha256": "143be7772d060c2f2386afb042505a522ee93ae60dd68366a5837a7ded185071"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Net4Quant_config.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Net4Quant_config.txt",
+      "sha256": "46fbb3e0a8e4bd7760d6959ea2459ffd68d0828ec5141900d6976565c6c0d834"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC_Logits_biases.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC_Logits_biases.txt",
+      "sha256": "7acff3140a048e4574389b7deef61bc38b89a072d43a7a923acf06ed26685daf"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv3_weights.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv3_weights.txt",
+      "sha256": "01e19ae57c5c5220f78315ab930cf3ebeaec870cbee933cb4ff44804f9f757a5"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv1_weights.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv1_weights.txt",
+      "sha256": "ff96834cf90e7d572f02aefd1961ccbf9518693566697506d4cc5173d87c2604"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv2_activations.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv2_activations.txt",
+      "sha256": "728e2a8ca2ae45270ec7e06cb328b5370ebbf9a691c9fa4a940fc84d9a3308a8"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv1_biases.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv1_biases.txt",
+      "sha256": "628594beb14d1bb6f129ccc124d6467dce671592bbaf2756c665cfe58d50552b"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC1_activations.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC1_activations.txt",
+      "sha256": "7ab2fef396b37782ea1fa77eedfecb19074b7e78a204f9c9b28e5b6606642204"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv3_activations.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv3_activations.txt",
+      "sha256": "50607314ed3d45113ba15a4c4084409b28879215e15b41839a0afd4a2582e6f8"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC1_biases.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC1_biases.txt",
+      "sha256": "b5db4e1ce6915b35c57be6ebf786bfc94977f87274c47f46d7492ce6f5967765"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC1_weights.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC1_weights.txt",
+      "sha256": "10173847b157467440d0940329dd6e4d5711a421c9f48d92f54e705647dd7f43"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv2_weights.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv2_weights.txt",
+      "sha256": "30c571f5490ceaf331315501281da94f6f504fd7f2f4e090df317218c920774c"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv3_biases.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv3_biases.txt",
+      "sha256": "bfce3c4ef9bff204a252c6f4503fa760d17df9ecc36a3320758ecdbc4d7b4c9a"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv2_biases.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv2_biases.txt",
+      "sha256": "135a67732ab5127e29073d0fcba889ecc66ce3eb2623505435404d7ea12d9ea6"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Conv1_activations.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Conv1_activations.txt",
+      "sha256": "317e58f96b041cddf2ffa14d72b08ef50b5f825f1e520aae43c8087f14eede8a"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC_Logits_weights.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC_Logits_weights.txt",
+      "sha256": "21e7dc94102b93bf589555e04e8729eff4de668e428ac559b33aeffc43219606"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/FC_Logits_activations.txt",
+      "target": "assets/models/lenet/Weights/MNIST/FC_Logits_activations.txt",
+      "sha256": "d8e8910c18361f79a40c24b37f7ef32ffed16d16a16bef4246dfd428e6cba30d"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Weights/MNIST/Net4Quant_names.txt",
+      "target": "assets/models/lenet/Weights/MNIST/Net4Quant_names.txt",
+      "sha256": "7fc2638a0d388f910cea5f4b4735cc6ea275c87d231e801f3edcf4d67287a6c4"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsFloat/BasicArith.h",
+      "target": "assets/models/lenet/Headers/OpsFloat/BasicArith.h",
+      "sha256": "063eb445e5c8fb77d31d6c9e64590206271f245948233e3d6c8876c67f22b8ae"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsFloat/NeuralNet.h",
+      "target": "assets/models/lenet/Headers/OpsFloat/NeuralNet.h",
+      "sha256": "8aaf0737f21883ed30291cd28b7baf007e831b31820056bbfe8244259629d9c4"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsQuant/BasicArith.h",
+      "target": "assets/models/lenet/Headers/OpsQuant/BasicArith.h",
+      "sha256": "a609ce6eba3f44bcb488bc089eb4f04dc72e086be9e65cb9fb895dcef2f46ad3"
+    },
+    {
+      "root": "project",
+      "source": "assets/models/lenet/Headers/OpsQuant/NeuralNet.h",
+      "target": "assets/models/lenet/Headers/OpsQuant/NeuralNet.h",
+      "sha256": "a1664286875936ab63b741458caed5dc03ac28b37450264ef7517b3107137669"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/mnist/MNIST_TestLabel.dat",
+      "target": "assets/datasets/mnist/MNIST_TestLabel.dat",
+      "sha256": "b00c1c90c51a6005aa65dbdac2843589c7580a99541ad50ec435a545b6c25947"
+    },
+    {
+      "root": "project",
+      "source": "assets/datasets/mnist/MNIST_TestData.dat",
+      "target": "assets/datasets/mnist/MNIST_TestData.dat",
+      "sha256": "4353573a24893cb2496f1d192793dc9ea13cb3e3acb0721444f501e70348f96a"
+    },
+    {
+      "root": "release",
+      "source": "model_accuracy/build/lut/hp.bin",
+      "target": "build/lut/hp.bin",
+      "sha256": "6a5df2ae03222713b56c4b39c94abb145ccabc1e08a201cd2a1736c58fbb6afc"
+    },
+    {
+      "root": "release",
+      "source": "model_accuracy/build/lut/lp.bin",
+      "target": "build/lut/lp.bin",
+      "sha256": "b1529e7bec214a01e1696f1a0a0cef9aad65e99974a83ead417025a670ceafb2"
+    },
+    {
+      "root": "release",
+      "source": "model_accuracy/build/lut/exact.txt",
+      "target": "build/lut/exact.txt",
+      "sha256": "1a8de44b3d78b8eb72b7375ee193f355196556e24ae005db4cba07d063fe3fd9"
+    },
+    {
+      "root": "release",
+      "source": "model_accuracy/build/lut/manifest.json",
+      "target": "build/lut/manifest.json",
+      "sha256": "1893b3acc94244a57cc5539bcf03f71236a4ca96cb84dc01fd6e29be92d22034"
+    }
+  ],
+  "excluded_large_datasets": [
+    "ImageNet face-blurred validation in class directories",
+    "COCO val2017 images and instances_val2017.json"
+  ]
+}

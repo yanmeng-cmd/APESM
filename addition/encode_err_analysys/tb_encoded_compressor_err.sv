@@ -12,9 +12,7 @@ module tb_encoded_compressor_err;
     wire carry;
     wire sum;
 
-    // ------------------------------------------------------------
     // HP test
-    // ------------------------------------------------------------
 //    hp_encoded_compressor u_hp_encoded_compressor (
 //        .a(a),
 //        .b(b),
@@ -26,9 +24,7 @@ module tb_encoded_compressor_err;
 //        .sum(sum)
 //    );
 
-    // ------------------------------------------------------------
     // LP test
-    // ------------------------------------------------------------
     lp_encoded_compressor u_lp_encoded_compressor (
         .a(a),
         .b(b),
@@ -90,50 +86,38 @@ module tb_encoded_compressor_err;
 
     initial begin
         if (!$value$plusargs("STIM=%s", stimulus_file)) begin
-            // 5-bit uniform stimulus file
              stimulus_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/input_dist/u5.txt";
 
-            // 6-bit uniform stimulus file
 //             stimulus_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/input_dist/u6.txt";
 
 
-            // 5-bit gaussian stimulus file
 //             stimulus_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/input_dist/g5.txt";
 
-            // 6-bit gaussian stimulus file
 //            stimulus_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/input_dist/g6.txt";
 
         end
 
         if (!$value$plusargs("OUT=%s", metrics_file)) begin
         
-            // 5-bit HP uniform metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/hp_u5.txt";
 
-            // 6-bit HP uniform metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/hp_u6.txt";
 
 
-            // 5-bit HP gaussian metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/hp_g5.txt";
 
-            // 6-bit HP gaussian metrics file
 //            metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/hp_g6.txt";
             
             
             
 
-            // 5-bit LP uniform metrics file
              metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/lp_u5.txt";
 
-            // 6-bit LP uniform metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/lp_u6.txt";
 
 
-            // 5-bit LP gaussian metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/lp_g5.txt";
 
-            // 6-bit LP gaussian metrics file
 //             metrics_file = "/home/yanmeng/vivado/vivado_project/AM_compare/src/addition/encode_err_analysys/output_dist/lp_g6.txt";
         end
 
@@ -151,14 +135,12 @@ module tb_encoded_compressor_err;
         end
 
         while (!$feof(file_in)) begin
-            // 5-bit stimulus file
             scan_r = $fscanf(file_in, "%b %b %b %b %b\n", a, b, c, d, e);
             if (scan_r != 5) begin
                 continue;
             end
             f = 1'b0;
 
-            // 6-bit stimulus file
 //            scan_r = $fscanf(file_in, "%b %b %b %b %b %b\n", a, b, c, d, e, f);
 //            if (scan_r != 6) begin
 //                continue;

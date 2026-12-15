@@ -1,6 +1,5 @@
 `timescale 1ns / 1ps
 
-// Low-precision encoded compressor aligned with the original lp2_compressor logic.
 module lp_encoded_compressor (
     input  wire a,
     input  wire b,

@@ -1,7 +1,5 @@
 `timescale 1ns / 1ps
 
-// Exhaustive MED, MRED, and NMED evaluation for the 8x8 multiplier.
-// Select the DUT by enabling one instance and leaving the other commented.
 module tb_multiplier8;
 
     reg  [7:0] A;
@@ -28,11 +26,16 @@ module tb_multiplier8;
 //    );
 
     // HP version
-     top_multiplier8_hp dut (
-         .A_multiplicand(A),
-         .B_multiplier  (B),
-         .final_product (P)
-     );
+//     top_multiplier8_hp dut (
+//         .A_multiplicand(A),
+//         .B_multiplier  (B),
+//         .final_product (P)
+//     );
+mult_8x8_1111 dut(
+.A(A),
+.B(B),
+.R(P)
+);
 
     initial begin
         error_sum     = 0;

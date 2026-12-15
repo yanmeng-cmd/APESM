@@ -1,7 +1,5 @@
 `timescale 1ns / 1ps
 
-// Random MED, MRED, and NMED evaluation for the 16x16 multiplier.
-// Select the DUT by enabling one instance and leaving the others commented.
 module tb_multiplier16;
 
     reg  [15:0] A;

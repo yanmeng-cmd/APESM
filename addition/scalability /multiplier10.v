@@ -19,9 +19,9 @@ Expanding the product P = A * B yields 4 partial products:
 |    mul10   | 112 Lut  |     836     |  10.482   | 
 
 
-|   Design   |  area   |  power(mW)  |  delay(ps) | MRED(%) | NMED(%) |
-|------------|---------|-------------|------------|---------|---------|   //{Exact(HH), Approx(HL), Approx(LH), Approx(LL)}
-|    mul10   | 101 Lut |     654     |  10.821    |  4.41   |  0.717  |
+|   Design   |  area   |  power(mW)  |  delay(ps) | 
+|------------|---------|-------------|------------| //{Exact(HH), Approx(HL), Approx(LH), Approx(LL)}
+|    mul10   | 100 Lut |     654     |  10.456    |  
 
 Under asymmetric bit-widths (e.g., 8×2), rigid module boundaries hinder EDA tools from trimming redundant zero-logic, 
 leading to a paradoxical increase in hardware overhead. Conversely, a boundaryless monolithic architecture is far better
@@ -30,7 +30,6 @@ suited for automatic optimization by EDA tools
 */
 
 
-// Configuration: Exact
 (* use_dsp = "no" *)
 module multiplier10 (
    input  wire [9:0] A_multiplicand,
@@ -71,19 +70,19 @@ endmodule
 //         .final_product (P_low_raw)
 //     );
 
-//     top_multiplier8_hp u2 (
+//     top_multiplier8_lp u2 (
 //         .A_multiplicand(Al),
 //         .B_multiplier  (Bh_ext),
 //         .final_product (P_mid1_raw)
 //     );
 
-//     top_multiplier8_hp u3 (
+//     top_multiplier8_lp u3 (
 //         .A_multiplicand(Ah_ext),
 //         .B_multiplier  (Bl),
 //         .final_product (P_mid2_raw)
 //     );
 
-//     (* use_dsp = "no" *) wire [3:0] P_high_raw = Ah * Bh; 
+//     wire [3:0] P_high_raw = Ah * Bh; 
 
 //     wire [19:0] P_low_ext  = {4'b0, P_low_raw};
 //     wire [19:0] P_mid1_shf = (Bh == 2'b00) ? 20'b0 : {P_mid1_raw[11:0], 8'b0};
