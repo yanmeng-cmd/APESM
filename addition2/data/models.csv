@@ -1,0 +1,8 @@
+Model,Metric,Baseline,APESM_HP,Diff_HP,APESM_LP,Diff_LP,Source
+LeNet-5,Accuracy percent,99.4,99.39,-0.010000000000005116,99.29,-0.10999999999999943,Verified historical per-task protocol; not a uniform-batch rerun
+ResNet-50,Accuracy percent,71.73030381822909,71.23827429645779,-0.49202952177130044,70.3542212532752,-1.3760825649538901,Verified historical per-task protocol; not a uniform-batch rerun
+MobileNetV1-SSD,COCO AP x100,15.894559292928987,15.693622021630377,-0.20093727129860994,13.499227459994154,-2.3953318329348328,Verified historical per-task protocol; not a uniform-batch rerun
+BERT-base SST-2,Accuracy percent,92.43119266055045,92.66055045871559,0.22935779816513957,90.94036697247707,-1.490825688073386,Verified historical per-task protocol; not a uniform-batch rerun
+BERT-large SST-2,Accuracy percent,93.34862385321101,93.92201834862385,0.5733944954128418,91.5137614678899,-1.8348623853211024,Verified historical per-task protocol; not a uniform-batch rerun
+BERT-base STS-B,Pearson x100,86.54464610385669,86.56199330750178,0.01734720364508746,85.56073965136378,-0.9839064524929171,Verified historical per-task protocol; not a uniform-batch rerun
+BERT-large STS-B,Pearson x100,89.50553978690672,89.83930503143665,0.3337652445299284,88.33385586066841,-1.171683926238316,Verified historical per-task protocol; not a uniform-batch rerun
